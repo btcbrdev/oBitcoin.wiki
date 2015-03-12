@@ -3,7 +3,7 @@
 _Apenas conteúdo original ou adaptados de fontes de **domínio público**_.
 
 ## O que é bitcoin?
-(draft: see https://github.com/btcbrdev/AprendaBitcoin)
+Bitcoin (BTC) é o primeiro e mais importante dinheiro eletrônico sem autoridade central, baseado na tecnologia open source P2P Blockchain desenvolvida em jan/2009 por Satoshi Nakamoto. Para mais informações acesse www.weusecoins.com
 
 ## Onde comprar bitcoins?
 
