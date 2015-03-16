@@ -8,7 +8,7 @@ Bitcoin é uma moeda digital que pode ser utilizada como forma de pagamento sem 
 ## Quanto vale um bitcoin?
 O valor de um bitcoin é determinado através da lei da oferta e da procura, estando sujeito a grande variações.Num momento de maior procura, o preço subirá, assim como o contrario também acontecerá.
 
-No Brasil, existem ferramentas que possibilitam determinar o preço médio da unidade do bitcoin em Reais, como: [Ixbtc](www.brbitcoin.com.br/ixbtc/) e  [Exchangewar](http://exchangewar.info/coinprice?BTC_BRL).
+No Brasil, existem ferramentas que possibilitam determinar o preço médio da unidade do bitcoin em Reais, como: [Ixbtc](http://www.brbitcoin.com.br/ixbtc/) e  [Exchangewar](http://exchangewar.info/coinprice?BTC_BRL).
 
 ## Onde comprar bitcoins?
 
