@@ -5,7 +5,7 @@ _Apenas conteúdo original ou adaptados de fontes de **domínio público**_.
 ## O que é bitcoin?
 Bitcoin (BTC ou XBT) é o primeiro e mais importante dinheiro eletrônico sem autoridade central, baseado na tecnologia open source P2P (ponto-a-ponto) Blockchain desenvolvida por Satoshi Nakamoto em janeiro de 2009.
 
-Normalmente emprega-se "Bitcoin" em maiúsculo para se referir ao protocolo (baseada na tecnologia Blockchain) e em minúsculo "bitcoin" para se referir a uma unidade da moeda. Bitcoin, além de um bem digital, pode ser considerado também um sistema de pagamento, totalmente independiente de qualquer sistema já existente, como cartões de crédito, Paypal, bancos e outros. Sua capacidade atual é de 7 transações por segundo, mas essa capacidade pode ser aumentada com o passar do tempo se houver necessidade.
+Normalmente emprega-se "Bitcoin" em maiúsculo para se referir ao protocolo (baseado na tecnologia Blockchain) e em minúsculo "bitcoin" para se referir a uma unidade da moeda. Bitcoin, além de um bem digital, pode ser considerado também um sistema de pagamento, totalmente independiente de qualquer sistema já existente, como cartões de crédito, Paypal, bancos e outros. Sua capacidade atual é de 7 transações por segundo, mas essa capacidade pode ser aumentada com o passar do tempo se houver necessidade.
 
 ## Quanto vale um bitcoin?
 O preço de mercado de um bitcoin é determinado através da lei da oferta e da procura, estando sujeito a variações em relação a outras moedas estatais ou ao ouro. Num momento de maior procura, o preço subirá, se a procura diminuir, o preço também diminuirá.
