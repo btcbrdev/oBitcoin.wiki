@@ -6,9 +6,9 @@ _Apenas conteúdo original ou adaptados de fontes de **domínio público**_.
 Bitcoin (BTC ou XBT) é o primeiro e mais importante dinheiro eletrônico sem autoridade central, baseado na tecnologia open source P2P (ponto-a-ponto) Blockchain desenvolvida por Satoshi Nakamoto em janeiro de 2009.
 
 ## Quanto vale um bitcoin?
-O valor de um bitcoin é determinado através da lei da oferta e da procura, estando sujeito a grande variações.Num momento de maior procura, o preço subirá, se a procura diminuir, o mesmo acontecerá com o preço.
+O preço de mercado de um bitcoin é determinado através da lei da oferta e da procura, estando sujeito a variações em relação a outras moedas estatais ou ao ouro. Num momento de maior procura, o preço subirá, se a procura diminuir, o preço também diminuirá.
 
-No Brasil, existem ferramentas que possibilitam determinar o preço médio da unidade do bitcoin em Reais, como: [Ixbtc](http://www.brbitcoin.com.br/ixbtc/) e  [Exchangewar](http://exchangewar.info/coinprice?BTC_BRL).
+No Brasil existe um índice chamado [IXBTC](http://www.brbitcoin.com.br/ixbtc/) que calcula um preço médio da unidade do bitcoin em reais (R$ / BRL). Existe também um site que lista o preço em diversas bolsas diferentes: [Exchangewar](http://exchangewar.info/coinprice?BTC_BRL).
 
 ## Onde comprar bitcoins?
 
