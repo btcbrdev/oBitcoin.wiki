@@ -22,9 +22,10 @@ No Brasil existem algumas exchanges já bem expressivas onde se pode adquirir bi
 ## Onde gastar bitcoins?
 Bitcoin é uma moeda e por isso é possível negociar qualquer bem diretamente com um negociante utilizando-o. Porém, a aceitação dessa moeda ainda é baixa, principalmente pela falta de conhecimento sobre ela. Mas isso não quer dizer que o poder de compra do bitcoin seja baixo.
 
-Em outros países, várias empresas já estão aderindo ao bitcoin, entre elas, as gigantes [Dell] (http://g1.globo.com/tecnologia/noticia/2014/07/fabricante-de-pcs-dell-comeca-aceitar-pagamentos-em-bitcoin.html), [Microsoft] (http://g1.globo.com/tecnologia/noticia/2014/12/microsoft-passa-aceitar-bitcoins-na-compra-de-apps-musicas-e-games.html) e  e no Brasil essa aceitação só cresce. Daniel Fraga, um ativo membro comunidade bitcoin e divulgador da moeda, criou um site onde lista empresas brasileiras que aceitam bitcoin, esse aqui: [Lojas que aceitam bitcoins] (http://lojabitcoin.blogspot.com.br/)
+No mundo todo, várias empresas já estão aderindo ao bitcoin, entre elas, as gigantes [Dell] (http://g1.globo.com/tecnologia/noticia/2014/07/fabricante-de-pcs-dell-comeca-aceitar-pagamentos-em-bitcoin.html) e a [Microsoft] (http://g1.globo.com/tecnologia/noticia/2014/12/microsoft-passa-aceitar-bitcoins-na-compra-de-apps-musicas-e-games.html). No Brasil essa aceitação só cresce, já existem até alguns sites que listam lojas que aceitam a moeda no país, entre eles o [Lojas que aceitam bitcoins] (http://lojabitcoin.blogspot.com.br/) e o [Bitcoin Empresas] (http://bitcoinempresas.com/)
  
-## Como mineirar bitcoins?
+## Como minerar bitcoins?
+
 
 ## Guardando seus bitcoins
 
