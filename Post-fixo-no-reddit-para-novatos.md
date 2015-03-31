@@ -83,10 +83,21 @@ Então é impossível minerar hoje em dia? Não, não é! Para isso existem os A
 Uma fazenda de mineração (mining farm) com vários ASICs (Imagem licenciada sob CC BY 2.0):
 ![](http://i.imgur.com/VC7RmsQ.jpg)
 
-
 ## Guardando seus bitcoins
+Como dinheiro "comum", o bitcoin é guardado em uma carteira, usa-se o termo em inglês *wallet*.
 
 ## Ganhando bitcoins
+Hoje em dia, a forma mais fácil e simples de se ganhar novos bitcoins, é através do reinvestimento. Ou seja, o usuário começa com um número x de bitcoins que comprou num período de valor mais baixo e pode vender os mesmos bitcoins em um período de valor mais alto. Esse tipo de negócio, chamado de *trading*, costuma ser mais demorado e exige uma atenção muito grande do investidor, pra saber o momento certo de comprar e vender. Os *trades*podem ocorrer diretamente entre uma pessoa e outra, ou através das exchanges, já citadas aqui em outros itens do texto.
+
+Uma outra forma, seria através de empréstimos descentralizados. Esse negócio consiste em um usuário solicitar um empréstimo para a comunidade sob uma taxa de juros que ele ache justa, outros usuários que estiverem interessados podem investir seus bitcoins para, depois do período estipulado, poderem retirar o montante investido mais o juros.
+
+Há alguns sites especializados nesse tipo de transação. Nesses sites, são verificadas várias coisas do usuário, entre elas, as redes sociais, a conta em empresas de pagamento como o PayPal e em outras de compra e venda, como a Amazon, a identidade, comprovantes de renda e de moradia e outros vários dados que possam aumentar a reputação da pessoa. O sistema funciona de forma que um usuário é avaliado pela comunidade, se ele paga suas transações em dia, ele é avaliado positivamente, caso contrário, negativamente. Quanto mais bem avaliado é o usuário, mais facilmente ele consegue um empréstimo. Exemplos de sites desse tipo são:
+
+#### # [BitLendingClub] (https://bitlendingclub.com/)
+![](http://i.imgur.com/m5mHXE4.png)
+
+#### # [BTCjam] (https://btcjam.com/)
+![](http://i.imgur.com/CCUnl3C.png)
 
 ## Unidades do bitcoin
 
