@@ -64,8 +64,8 @@ No mundo todo, várias empresas já estão aderindo ao bitcoin, entre elas, as g
 
 No Brasil essa aceitação só cresce, já existem até alguns sites que listam lojas que aceitam a moeda no país, citaremos duas aqui:
 
-*[Lojas que aceitam bitcoins] (http://lojabitcoin.blogspot.com.br/)
-*[Bitcoin Empresas] (http://bitcoinempresas.com/)
+* [Lojas que aceitam bitcoins] (http://lojabitcoin.blogspot.com.br/)
+* [Bitcoin Empresas] (http://bitcoinempresas.com/)
  
 ## Como minerar bitcoins?
 Para isso você precisa executar um software que trabalha em cima do poder de processamento de um hardware. Antigamente era possível e rentável minerar bitcoins utilizando o processamento de computadores pessoais, através de seus processadores e placas gráficas, mas quanto mais o tempo passa, mais impossível e menos rentável fica essa atividade. Por que isso aconteceu? Quanto maior o processamento da rede, maior é a dificuldade de se encontrar novos blocos de mineração, dessa forma é determinado o protocolo Bitcoin, assim, o sistema compensa a maior capacidade de processamento aumentando a dificuldade de se processar um bloco. Um bloco é um arquivo que possui uma identificação (data, hora e informações genéricas) e dentro desse arquivo está o registro das transações mais recentes efetuadas com bitcoin e que ainda não foram registradas em outros blocos. Então, de forma resumida, os mineradores são uma forma de manter a rede Bitcoin segura e operante, em troca desse serviço, eles ganham uma recompensa pelo seu trabalho (em bitcoins).
