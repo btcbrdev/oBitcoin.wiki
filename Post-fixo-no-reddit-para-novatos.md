@@ -107,11 +107,11 @@ Há alguns sites especializados nesse tipo de transação. Nesses sites, são ve
 E claro, sempre haverá a mineração caso você esteja disposto a investir uma quantia em ASICs, que já foram explicados no tópico de mineração.
 
 ## Unidades do bitcoin
-|megaBitcoin  |MBTC   |1.000.000   |Raramente usado   |
-|---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+|Unidade  |Abreviação  |Quantidade em bitcoin   |Uso   |
+|---|---|---|---|
+|megaBitcoin  |MBTC    |1.000.000   |Raramente usado  |
+|   |   |   |   |
+|   |   |   |   |
 ## Comunidade brasileira
 * Facebook
 * Reddit
