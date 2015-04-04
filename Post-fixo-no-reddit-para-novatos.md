@@ -16,11 +16,11 @@ Assim como nas moedas estatais, **o preço do Bitcoin varia e pode ser diferente
 
 Com o Bitcoin não é diferente, o preço do Bitcoin pode variar dependendo de onde você comprar (exchanges) ou de quem (diretamente de pessoas). Não se preocupe, explicaremos melhor isso [no próximo tópico](ondecomprar). Para se ter uma ideia do preço médio do Bitcoin você pode dar uma olhada em sites como os que seguem. o [Mercado de Bitcoins (CoinBR)](https://www.coinbr.net/novo/bitcoins/o-mercado-de-bitcoins/), [IXBTC](http://www.brbitcoin.com.br/ixbtc/) e [ExchangeWar](http://exchangewar.info/coinprice?BTC_BRL).
 
-*[Mercado de Bitcoins](https://www.coinbr.net/novo/bitcoins/o-mercado-de-bitcoins/) (CoinBR)
+* [Mercado de Bitcoins](https://www.coinbr.net/novo/bitcoins/o-mercado-de-bitcoins/) (CoinBR)
 
-*[Índice Brasileiro de Bitcoin](http://www.brbitcoin.com.br/ixbtc/) (IXBTC)
+* [Índice Brasileiro de Bitcoin](http://www.brbitcoin.com.br/ixbtc/) (IXBTC)
 
-*[Exchange War](http://exchangewar.info/coinprice?BTC_BRL)
+* [Exchange War](http://exchangewar.info/coinprice?BTC_BRL)
 
 ## <a name="ondecomprar"></a> Onde comprar bitcoins?
 Como já [explicado anteriormente](oque), o Bitcoin é uma moeda digital e assim como as demais moedas, pode ser adquirida de diversas formas:
