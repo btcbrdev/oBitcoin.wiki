@@ -95,7 +95,7 @@ As wallets são geradas de acordo com a demanda da comunidade Bitcoin. Como já 
 
 Então, o número de endereços gerados é virtualmente infinito.
 
-Mas essas carteiras oferecem a segurança que um banco teoricamente nos ofereceria? 
+Mas essas carteiras oferecem a segurança que um banco teoricamente nos ofereceria? Em primeiro lugar, não se envia para o nome de uma pessoa ou um número como um e-mail, por exemplo, o endereço na verdade é uma assinatura digital única que mantém o usuário anônimo.
 
 ## Ganhando bitcoins
 Hoje em dia, a forma mais fácil e simples de se ganhar novos bitcoins, é através do reinvestimento. Ou seja, o usuário começa com um número x de bitcoins que comprou num período de valor mais baixo e pode vender os mesmos bitcoins em um período de valor mais alto. Esse tipo de negócio, chamado de *trading*, costuma ser mais demorado e exige uma atenção muito grande do investidor, pra saber o momento certo de comprar e vender. Os *trades*podem ocorrer diretamente entre uma pessoa e outra, ou através das exchanges, já citadas aqui em outros itens do texto.
@@ -107,7 +107,11 @@ Há alguns sites especializados nesse tipo de transação. Nesses sites, são ve
 E claro, sempre haverá a mineração caso você esteja disposto a investir uma quantia em ASICs, que já foram explicados no tópico de mineração.
 
 ## Unidades do bitcoin
-
+|megaBitcoin  |MBTC   |1.000.000   |Raramente usado   |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
 ## Comunidade brasileira
 * Facebook
 * Reddit
