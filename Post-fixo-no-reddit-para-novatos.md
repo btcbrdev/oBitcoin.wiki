@@ -84,12 +84,18 @@ Uma fazenda de mineração (mining farm) com vários ASICs (Imagem licenciada so
 ![](http://i.imgur.com/VC7RmsQ.jpg)
 
 ## Guardando seus bitcoins
-Como dinheiro "comum", o bitcoin é guardado em uma carteira, usa-se o termo em inglês *wallet*. Essas carteiras são virtuais, é claro e possuem um endereço, através desse endereço é que acontecem as transações de um usuário ao outro, como se fosse os dados bancários de alguém, porém, totalmente descentralizado. As wallets são geradas de acordo com a demanda da comunidade Bitcoin. Como já foi explicado, o bitcoin é um bem escasso e isso dá a ele o seu valor monetário, as wallets também seriam? A resposta é sim, há um número limitado de carteiras que podem ser geradas pelo protocolo, mas esse número é quase inconcebível, 2^160 (dois elevado a cento e sessenta) endereços, para se ter uma noção do quanto é isso, vamos a um breve comparativo.
+Como dinheiro "comum", o bitcoin é guardado em uma carteira, usa-se o termo em inglês *wallet*. Essas carteiras são virtuais, é claro e possuem um endereço, através desse endereço é que acontecem as transações de um usuário ao outro, como se fosse os dados bancários de alguém, porém, totalmente descentralizado, ou seja, você é seu próprio banco.
+
+As wallets são geradas de acordo com a demanda da comunidade Bitcoin. Como já foi explicado, o bitcoin é um bem escasso e isso dá a ele o seu valor monetário, as wallets também seriam? A resposta é sim, há um número limitado de carteiras que podem ser geradas pelo protocolo. Isso não seria um problema? Afinal, as empresas que trabalham com bitcoins precisam gerar wallets novas a todo momento, uma hora isso vai acabar, não? Sim, vai, mas isso demora. O [número de carteiras] (https://bitcointalk.org/index.php?topic=678778.msg7694678#msg7694678) é quase inconcebível, 2^160 (dois elevado a cento e sessenta) endereços, para se ter uma noção do quanto é isso, vamos a um breve comparativo.
 
 * Convertido o número de carteiras para base decimal, teríamos 1,46 x 10^47 ou 146 seguido de 45 zeros.
 * A Terra possui 10^20 (dez elevado a vinte) grãos de areia
 * A Via Láctea possui 10^11 (dez elevado a onze) estrelas
 * Se cada uma das 7 bilhões de pessoas na Terra criassem um endereço Bitcoin por segundo, seriam necessários 2.08 x 10^38 (dez elevado a trinta e oito) segundos para criar todos os  endereços. Convertendo em anos temos que demoraríamos 6 x 10^30 (dez elevado a trinta) ou 6.000.000.000.000.000.000.000.000.000.000 (seis nonilhões) de anos, incontáveis vezes mais tempo do que a idade do Universo.
+
+Então, o número de endereços gerados é virtualmente infinito.
+
+Mas essas carteiras oferecem a segurança que um banco teoricamente nos ofereceria? 
 
 ## Ganhando bitcoins
 Hoje em dia, a forma mais fácil e simples de se ganhar novos bitcoins, é através do reinvestimento. Ou seja, o usuário começa com um número x de bitcoins que comprou num período de valor mais baixo e pode vender os mesmos bitcoins em um período de valor mais alto. Esse tipo de negócio, chamado de *trading*, costuma ser mais demorado e exige uma atenção muito grande do investidor, pra saber o momento certo de comprar e vender. Os *trades*podem ocorrer diretamente entre uma pessoa e outra, ou através das exchanges, já citadas aqui em outros itens do texto.
