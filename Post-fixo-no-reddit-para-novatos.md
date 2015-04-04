@@ -117,7 +117,7 @@ E claro, sempre haverá a mineração caso você esteja disposto a investir uma 
 |centiBitcoin |cBTC |0,01 |Muito usado em 2013 |bitcent |
 |miliBitcoin |mBTC |0,001 |Subdivisão muito usada |millibit, millicoin, millie |
 |microBitcoin |μBTC |0,000001 |Subdivisão muito usada |bit |
-|Finney |- |0.0000001 |- |- |
+|Finney |- |0.0000001 |Raramente usado |- |
 |satoshi|- |0.00000001 |Frequentemente usada, menor unidade possível |- |
 
 ## Comunidade brasileira
