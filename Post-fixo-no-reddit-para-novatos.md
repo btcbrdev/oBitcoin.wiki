@@ -46,18 +46,18 @@ Essas corretoras fornecem um serviço de intermediação entre compradores e ven
 
 Você pode conferir uma extensa lista de corretoras mundiais no [ExchangeWar](http://www.exchangewar.info). Algumas das principais corretoras brasileiras são:
 
- - Foxbit
- - MercadoBitcoin
- - Bitcoin To You
- - Basebit
- - BitInvest
+ - [Foxbit] (http://www.foxbit.com.br/)
+ - [MercadoBitcoin] (https://www.mercadobitcoin.com.br/)
+ - [Bitcoin To You] (https://www.bitcointoyou.com/)
+ - [Basebit] (https://www.basebit.com.br/)
+ - [BitInvest] (https://www.bitinvest.com.br/)
 
 #### 3. Compra/venda de uma casa de câmbio
 As casas de câmbio são provavelmente a forma mais barata de se obter bitcoins. Elas são empresas que mineram bitcoins, por isso você (tecnicamente) está comprando diretamente do *fornecedor* (vale frisar o itálico).
 
 **Entre as casas de câmbio disponíveis no Brasil estão**:
- - CoinBR
- - Coinverse
+ - [CoinBR] (https://www.coinbr.net/)
+ - [Coinverse] (https://coinverse.com.br/)
 
 
 ## Onde gastar bitcoins?
@@ -91,13 +91,9 @@ Hoje em dia, a forma mais fácil e simples de se ganhar novos bitcoins, é atrav
 
 Uma outra forma, seria através de empréstimos descentralizados. Esse negócio consiste em um usuário solicitar um empréstimo para a comunidade sob uma taxa de juros que ele ache justa, outros usuários que estiverem interessados podem investir seus bitcoins para, depois do período estipulado, poderem retirar o montante investido mais o juros.
 
-Há alguns sites especializados nesse tipo de transação. Nesses sites, são verificadas várias coisas do usuário, entre elas, as redes sociais, a conta em empresas de pagamento como o PayPal e em outras de compra e venda, como a Amazon, a identidade, comprovantes de renda e de moradia e outros vários dados que possam aumentar a reputação da pessoa. O sistema funciona de forma que um usuário é avaliado pela comunidade, se ele paga suas transações em dia, ele é avaliado positivamente, caso contrário, negativamente. Quanto mais bem avaliado é o usuário, mais facilmente ele consegue um empréstimo. Exemplos de sites desse tipo são:
+Há alguns sites especializados nesse tipo de transação. Nesses sites, são verificadas várias coisas do usuário, entre elas, as redes sociais, a conta em empresas de pagamento como o PayPal e em outras de compra e venda, como a Amazon, a identidade, comprovantes de renda e de moradia e outros vários dados que possam aumentar a reputação da pessoa. O sistema funciona de forma que um usuário é avaliado pela comunidade, se ele paga suas transações em dia, ele é avaliado positivamente, caso contrário, negativamente. Quanto mais bem avaliado é o usuário, mais facilmente ele consegue um empréstimo. Exemplos de sites desse tipo são o [BitLendingClub] (https://bitlendingclub.com/) e o [BTCjam] (https://btcjam.com/).
 
-#### # [BitLendingClub] (https://bitlendingclub.com/)
-![](http://i.imgur.com/m5mHXE4.png)
-
-#### # [BTCjam] (https://btcjam.com/)
-![](http://i.imgur.com/CCUnl3C.png)
+E claro, sempre haverá a mineração caso você esteja disposto a investir uma quantia em ASICs, que já foram explicados no tópico de mineração.
 
 ## Unidades do bitcoin
 
