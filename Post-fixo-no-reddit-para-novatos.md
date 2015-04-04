@@ -107,12 +107,19 @@ Há alguns sites especializados nesse tipo de transação. Nesses sites, são ve
 E claro, sempre haverá a mineração caso você esteja disposto a investir uma quantia em ASICs, que já foram explicados no tópico de mineração.
 
 ## Unidades do bitcoin
-|Unidade |Abreviação |Quantidade em bitcoin |Uso |
-|---|---|---|---|
-|megaBitcoin |MBTC |1.000.000 |Raramente usado |
-|kiloBitcoin |kBTC |1.000 |Raramente usado |
-|decaBitcoin |daBTC |10 |Raramente usado |
-|Bitcoin |BTC |1 | Unidade básica|
+|Unidade |Abreviação |Quantidade em bitcoin |Uso |Nome alternativo |
+|---|---|---|---|---|
+|megaBitcoin |MBTC |1.000.000 |Raramente usado | - |
+|kiloBitcoin |kBTC |1.000 |Raramente usado | - |
+|decaBitcoin |daBTC |10 |Raramente usado | - |
+|Bitcoin |BTC |1 | Unidade básica|Coin |
+|deciBitcoin |dBTC |0,1 |Raramente usado | - |
+|centiBitcoin |cBTC |0,01 |Muito usado em 2013 |bitcent |
+|miliBitcoin |mBTC |0,001 |Subdivisão muito usada |millibit, millicoin, millie |
+|microBitcoin |μBTC |0,000001 |Subdivisão muito usada |bit |
+|Finney |- |0.0000001 |- |- |
+|satoshi|- |0.00000001 |Frequentemente usada, menor unidade possível |- |
+
 ## Comunidade brasileira
 * Facebook
 * Reddit
