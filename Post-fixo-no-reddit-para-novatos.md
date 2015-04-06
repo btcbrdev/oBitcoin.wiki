@@ -39,7 +39,7 @@ Uma das maneiras mais baratas de se comprar bitcoins é comprando diretamente de
 #### 2. Compra/venda indireta (com intermediário)
 Outra forma de se comprar bitcoins (e essa provavelmente é a maneira mais fácil, embora não seja a mais barata) é utilizando um intermediário que viabilize a compra e venda de bitcoins entre pessoas interessadas. Esses intermediários são as "corretoras" de bitcoins, embora sejam mais conhecidas (erroneamente) por *exchanges* no Brasil.
 
-Essas corretoras fornecem um serviço de intermediação entre compradores e vendedores de bitcoin - obviamente cobrando uma taxa para tal. Por causa disso o bitcoin não corretoras tem um preço final um pouco mais alto do que se fosse comprar de outras maneiras, mas devido ao altíssimo volume de compra/venda de bitcoins, uma operação pode ser realizada até mesmo em segundos.
+Essas corretoras fornecem um serviço de intermediação entre compradores e vendedores de bitcoin - obviamente cobrando uma taxa para tal. Por causa disso o bitcoin nas corretoras tem um preço final um pouco mais alto do que se fosse comprar de outras maneiras, mas devido ao altíssimo volume de compra/venda de bitcoins, uma operação pode ser realizada até mesmo em segundos.
 
 Você pode conferir uma extensa lista de corretoras mundiais no [ExchangeWar](http://www.exchangewar.info). Algumas das principais corretoras brasileiras são:
 
