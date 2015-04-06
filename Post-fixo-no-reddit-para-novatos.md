@@ -107,7 +107,7 @@ Algumas dicas importantes para proteger sua wallet, são:
 * Não use wallets online em computadores inseguros.
 * Pense numa espécie de testamento caso aconteça algum problema com você. Se você, por algum motivo, nunca mais poder acessar a wallet, o dinheiro ficará perdido para sempre, então combine com sua família, amigos ou pessoas de confiança, uma forma de acessar a wallet nesses casos.
 
-Uma outra alternativa, é fazer uma paper wallet, que seria um papel, ou cartão que andaria constantemente com o usuário e através de uma chave contida nele, seria possível acessar a carteira. Por esse tipo de carteira não ter contato algum com a web, a não ser quando o usuário acessa, pode ser um dos estilos mais seguros de wallet.
+Uma outra alternativa, é fazer uma [paper wallet](https://bitcoinpaperwallet.com/), que seria um papel, ou cartão que andaria constantemente com o usuário e através de uma chave contida nele, seria possível acessar a carteira. Por esse tipo de carteira não ter contato algum com a web, a não ser quando o usuário acessa, pode ser um dos estilos mais seguros de wallet.
 
 ## Ganhando bitcoins
 Hoje em dia, a forma mais fácil e simples de se ganhar novos bitcoins, é através do reinvestimento. Ou seja, o usuário começa com um número x de bitcoins que comprou num período de valor mais baixo e pode vender os mesmos bitcoins em um período de valor mais alto. Esse tipo de negócio, chamado de *trading*, costuma ser mais demorado e exige uma atenção muito grande do investidor, pra saber o momento certo de comprar e vender. Os *trades*podem ocorrer diretamente entre uma pessoa e outra, ou através das exchanges, já citadas aqui em outros itens do texto.
