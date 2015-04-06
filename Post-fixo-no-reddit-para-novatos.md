@@ -93,7 +93,21 @@ As wallets são geradas de acordo com a demanda da comunidade Bitcoin. Como já 
 
 Então, o número de endereços gerados é virtualmente infinito.
 
-Mas essas carteiras oferecem a segurança que um banco teoricamente nos ofereceria? Em primeiro lugar, não se envia para o nome de uma pessoa ou um número como um e-mail, por exemplo, o endereço na verdade é uma assinatura digital única que mantém o usuário anônimo.
+Mas essas carteiras oferecem a segurança que um banco teoricamente nos ofereceria? Em primeiro lugar, não se envia para o nome de uma pessoa ou um número como um e-mail, por exemplo. O endereço, na verdade, é uma assinatura digital única que mantém o usuário anônimo. Existem várias carteiras, dentre elas podemos destacar [Bitcoin Core](https://bitcoin.org/pt_BR/download), [MultiBit](https://multibit.org/), [Armory](https://bitcoinarmory.com/), [mSIGNA](https://ciphrex.com/), [Ninki](https://chrome.google.com/webstore/detail/ninki-wallet/ojjnofoknpfkbbamkfililnkoeoiohih), [Green Adress](https://chrome.google.com/webstore/detail/greenaddress/dgbimgjoijjemhdamicmljbncacfndmp) e [Electrum](https://electrum.org/). É possível fazer o backup de todas essas carteiras, ou seja, salvar um arquivo que contém os dados de acesso à carteira futuramente, a forma mais segura de possuir wallets, é deixar esses arquivos offlines, em um lugar onde não se possa perdê-lo ou apagá-lo.
+
+No site da [Bitcoin.org](https://bitcoin.org/pt_BR/escolha-sua-carteira) é possível ver as especificações de todas as carteiras citadas aqui.
+
+Algumas dicas importantes para proteger sua wallet, são:
+* Nunca esqueça sua senha.
+* Use uma senha realmente forte, com letras maiúsculas e minúsculas, números e caracteres especiais.
+* Sempre faça o backup de sua carteira e guarde num local seguro, caso ocorra um problema no seu computador e a wallet tiver armazenada nele com bitcoins, o dinheiro é perdido para sempre e é impossível resgatá-lo, a não ser pelo backup.
+* Se for armazenar o backup online, na nuvem, por exemplo, criptografe o arquivo.
+* Mantenha seu software sempre atualizado.
+* Se possível, faça uma autenticação de dois fatores para serviços online (two factor authentication).
+* Não use wallets online em computadores inseguros.
+* Pense numa espécie de testamento caso aconteça algum problema com você. Se você, por algum motivo, nunca mais poder acessar a wallet, o dinheiro ficará perdido para sempre, então combine com sua família, amigos ou pessoas de confiança, uma forma de acessar a wallet nesses casos.
+
+Uma outra alternativa, é fazer uma paper wallet, que seria um papel, ou cartão que andaria constantemente com o usuário e através de uma chave contida nele, seria possível acessar a carteira. Por esse tipo de carteira não ter contato algum com a web, a não ser quando o usuário acessa, pode ser um dos estilos mais seguros de wallet.
 
 ## Ganhando bitcoins
 Hoje em dia, a forma mais fácil e simples de se ganhar novos bitcoins, é através do reinvestimento. Ou seja, o usuário começa com um número x de bitcoins que comprou num período de valor mais baixo e pode vender os mesmos bitcoins em um período de valor mais alto. Esse tipo de negócio, chamado de *trading*, costuma ser mais demorado e exige uma atenção muito grande do investidor, pra saber o momento certo de comprar e vender. Os *trades*podem ocorrer diretamente entre uma pessoa e outra, ou através das exchanges, já citadas aqui em outros itens do texto.
