@@ -60,9 +60,9 @@ As casas de câmbio são provavelmente a forma mais barata de se obter bitcoins.
 ## Onde gastar bitcoins?
 Bitcoin é uma moeda e por isso é possível negociar qualquer bem diretamente com um negociante utilizando-o. Porém, a aceitação dessa moeda ainda é baixa, principalmente pela falta de conhecimento sobre ela. Mas isso não quer dizer que o poder de compra do bitcoin seja baixo.
 
-No mundo todo, várias empresas já estão aderindo ao bitcoin, entre elas, as gigantes [Dell] (http://g1.globo.com/tecnologia/noticia/2014/07/fabricante-de-pcs-dell-comeca-aceitar-pagamentos-em-bitcoin.html) e a [Microsoft] (http://g1.globo.com/tecnologia/noticia/2014/12/microsoft-passa-aceitar-bitcoins-na-compra-de-apps-musicas-e-games.html). 
+No mundo todo várias empresas já estão aderindo ao Bitcoin, entre elas estão algumas gigantes como a [Dell] (http://g1.globo.com/tecnologia/noticia/2014/07/fabricante-de-pcs-dell-comeca-aceitar-pagamentos-em-bitcoin.html) e a [Microsoft] (http://g1.globo.com/tecnologia/noticia/2014/12/microsoft-passa-aceitar-bitcoins-na-compra-de-apps-musicas-e-games.html). Confira uma lista com os mais de 100 mil lugares que já aceitam Bitcoin no [SpendBitcoins](http://www.spendbitcoins.com) ou no [CoinMap](http://coinmap.org/).
 
-No Brasil essa aceitação só cresce, já existem até alguns sites que listam lojas que aceitam a moeda no país, citaremos duas aqui:
+No Brasil a adoção do Bitcoin tem aumentado cada vez mais e pode ser observada em sites que listam as lojas que já aceitam esse método de pagamento aqui no país:
 
 * [Lojas que aceitam bitcoins] (http://lojabitcoin.blogspot.com.br/)
 * [Bitcoin Empresas] (http://bitcoinempresas.com/)
