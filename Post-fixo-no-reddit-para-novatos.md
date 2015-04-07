@@ -32,7 +32,6 @@ Como já [explicado anteriormente](#oque), o Bitcoin é uma moeda digital e assi
 Aqui falaremos sobre como comprar bitcoins de outras pessoas. Posteriormente falaremos sobre mineração e também sobre oferta de bens e/ou produtos em troca de bitcoins. Como veremos a seguir, é possível comprar bitcoins de três maneiras.
 
 #### 1. Compra/venda direta (pessoa a pessoa)
-![Comprando bitcoins diretamente de outros usuários](http://i.imgur.com/ZrvcwaL.png)
 
 Uma das maneiras mais baratas de se comprar bitcoins é comprando diretamente de outras pessoas que já possuem a moeda. Algumas formas de se fazer isso é utilizar sites que permitem essa compra e venda direta (como o [LocalBitcoins](https://localbitcoins.com/)) ou também procurar pessoas na sua cidade que possuam bitcoins e queiram vender.
 
@@ -78,9 +77,6 @@ Todas as transações, ou seja, as movimentações em bitcoins realizadas entre 
 
 **Então...é impossível minerar hoje em dia?** Não, não é! Para isso existem os ASICs (Circuitos Integrados de Aplicação Específica, em inglês *Application Specific Integrated Circuits*), hardwares específicos para mineração. Há uma lista na [Bitcoin Wiki](https://en.bitcoin.it/wiki/Mining_hardware_comparison), em inglês, onde estão listados todos os ASICs disponíveis no mercado e também placas gráficas e processadores. **É importante notar que embora seja possível minerar bitcoins, não é algo recomendado aos brasileiros, uma vez que o equipamento é caro, importado e possui taxas de importação - além da energia elétrica brasileira, que inviabiliza totalmente o processo.**
 
-Na imagem abaixo, uma fazenda de mineração (mining farm) com vários ASICs:
-![Imagem licenciada sob CC BY 2.0](http://i.imgur.com/VC7RmsQ.jpg)
-
 ## Guardando seus bitcoins
 Como dinheiro "comum", o bitcoin é guardado em uma carteira, usa-se o termo em inglês *wallet*. Essas carteiras são virtuais, é claro e possuem um endereço, através desse endereço é que acontecem as transações de um usuário ao outro, como se fosse os dados bancários de alguém, porém, totalmente descentralizado, ou seja, você é seu próprio banco.
 
@@ -114,7 +110,7 @@ Hoje em dia, a forma mais fácil e simples de se ganhar novos bitcoins, é atrav
 
 Uma outra forma, seria através de empréstimos descentralizados. Esse negócio consiste em um usuário solicitar um empréstimo para a comunidade sob uma taxa de juros que ele ache justa, outros usuários que estiverem interessados podem investir seus bitcoins para, depois do período estipulado, poderem retirar o montante investido mais o juros.
 
-Há alguns sites especializados nesse tipo de transação. Nesses sites, são verificadas várias coisas do usuário, entre elas, as redes sociais, a conta em empresas de pagamento como o PayPal e em outras de compra e venda, como a Amazon, a identidade, comprovantes de renda e de moradia e outros vários dados que possam aumentar a reputação da pessoa. O sistema funciona de forma que um usuário é avaliado pela comunidade, se ele paga suas transações em dia, ele é avaliado positivamente, caso contrário, negativamente. Quanto mais bem avaliado é o usuário, mais facilmente ele consegue um empréstimo. Exemplo de um site desse tipo é o [BitLendingClub](https://bitlendingclub.com/). 
+Há alguns sites especializados nesse tipo de transação. Nesses sites, são verificadas várias coisas do usuário, entre elas, as redes sociais, a conta em empresas de pagamento como o PayPal e em outras de compra e venda, como a Amazon, a identidade, comprovantes de renda e de moradia e outros vários dados que possam aumentar a reputação da pessoa. O sistema funciona de forma que um usuário é avaliado pela comunidade, se ele paga suas transações em dia, ele é avaliado positivamente, caso contrário, negativamente. Quanto mais bem avaliado é o usuário, mais facilmente ele consegue um empréstimo.
 
 E claro, sempre haverá a mineração caso você esteja disposto a investir uma quantia em ASICs, que já foram explicados no tópico de mineração.
 
@@ -133,8 +129,8 @@ E claro, sempre haverá a mineração caso você esteja disposto a investir uma 
 |satoshi|- |0.00000001 |Frequentemente usada, menor unidade possível |- |
 
 ## Comunidade brasileira
-* Facebook
-* Reddit
-* Github (devs)
-* Bitcointalk.org
-* IRC
+* Facebook: [Link 1](https://www.facebook.com/groups/btcbr) e [Link 2](https://www.facebook.com/groups/bitcoin.brasil.2)
+* [Reddit](http://www.reddit.com/r/oBitcoin/)
+* [Github (devs)](https://github.com/btcbrdev/)
+* [Bitcointalk.org](https://bitcointalk.org/index.php?board=29.0)
+* IRC: *Freenode #bitcoin-bra*
