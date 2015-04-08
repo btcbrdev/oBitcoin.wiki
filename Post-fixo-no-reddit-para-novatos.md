@@ -4,6 +4,8 @@ _Use apenas conteúdo original ou adaptados de fontes de **domínio público**_.
 
 LICENÇA (qualquer uma delas): public domain, MIT, http://unlicense.org/ ou https://creativecommons.org/publicdomain/zero/1.0/
 
+Autores: Guilherme Passos e outros.
+
 ## <a name="oque"></a> O que é bitcoin?
 Bitcoin (BTC ou XBT) é o primeiro e mais importante dinheiro eletrônico sem autoridade central, baseado na tecnologia open source P2P (ponto-a-ponto) Blockchain¹ desenvolvida por Satoshi Nakamoto em janeiro de 2009.
 
