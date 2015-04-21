@@ -79,6 +79,7 @@ Alguns locais porém já aceitam a moeda digital diretamente, como é o caso da 
 Confira uma lista com mais de 100 mil lugares que já aceitam diretamente o bitcoin em [SpendBitcoins](http://www.spendbitcoins.com) ou no [CoinMap](http://coinmap.org/).
 
 Segue algumas listas de locais que aceitam bitcoin no Brasil:
+
 * [Lojas que aceitam bitcoins] (http://lojabitcoin.blogspot.com.br/)
 * [Bitcoin Empresas] (http://bitcoinempresas.com/)
  
