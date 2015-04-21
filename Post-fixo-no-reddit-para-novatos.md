@@ -51,6 +51,7 @@ Uma das maneiras mais baratas de se negociar bitcoins, porque não tem taxas, é
 Por ser uma maneira relativamente arriscada, pois não há um mediador para casos de descumprimento de uma das partes, a **reputação** de alguém deve ser muito considerada. Exemplo: prefira negociar com alguém do seu círculo de amizades (rede de confiança), alguém que você confie muito como familiares e amigos, ou por uma indicação (amigo de amigo). Se a outra parte teu uma reputação duvidosa, prefira negociar aos poucos (divida os valores em várias partes menores e vá trocando aos poucos).
 
 Algumas ferramentas auxiliam nesse processo de reputação e rede de confiança, sendo elas:
+
 * A mais tradicional, confiável e mais importante: [Bitcoin OTC WoT](https://bitcoin-otc.com/trust.php) que mantém um "grafo de confiança" e pode ser acessada através de comandos para um _bot_ de um canal IRC. Se quiser aprender mais, entre na comunidade [Bitcoin OTC WoT Brasil](https://www.facebook.com/groups/otc.br/) para pedir auxílio em português.
 * [LocalBitcoins](https://localbitcoins.com/) lista alguns interessados em negociar na sua região.
 
