@@ -7,7 +7,7 @@ LICENÇA (qualquer uma delas): public domain, MIT, http://unlicense.org/ ou http
 Autores: Guilherme Passos e outros.
 
 ## O que é bitcoin?
-Bitcoin (BTC ou XBT) é o primeiro e mais importante dinheiro eletrônico sem autoridade central, baseado numa tecnologia open-source inédita chamada Blockchain, que foi desenvolvida por Satoshi Nakamoto em janeiro de 2009. Essa tecnologia permite a criação de um "banco de dados" confiável P2P (ponto-a-ponto), o que abre caminho para muitos tipos de inovações, sendo uma delas o próprio bitcoin e outras como contratos descentralizados, por exemplo.
+Bitcoin (BTC ou XBT) é o primeiro e mais importante dinheiro eletrônico sem autoridade central, baseado numa tecnologia open-source inédita chamada Blockchain, que foi desenvolvida por Satoshi Nakamoto em janeiro de 2009. Essa tecnologia permite a criação de um "banco de dados" confiável P2P (ponto-a-ponto), o que abre caminho para muitos tipos de inovação, sendo uma delas o próprio bitcoin e outras como contratos descentralizados, por exemplo.
 
 Normalmente emprega-se "Bitcoin" em maiúsculo para se referir ao protocolo (baseado na tecnologia Blockchain) e em minúsculo "bitcoin" para se referir a uma unidade da moeda. Bitcoin, além de um bem digital, pode ser considerado também um sistema de pagamento, totalmente independente de qualquer sistema já existente, como cartões de crédito, Paypal, bancos e outros. Sua capacidade atual estimada é de 7 transações por segundo, mas essa capacidade pode ser aumentada com o passar do tempo se houver necessidade. Por ser puramente digital e distribuído, o Bitcoin funciona 24/7 e tem alcance mundial, além de ter locais especializados de troca pela moeda local (chamados _exchange_) nas principais cidades do mundo.
 
