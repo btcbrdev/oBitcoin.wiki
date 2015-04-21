@@ -38,36 +38,43 @@ Para um gráfico da volatidade ao longo do tempo, acesse:
 ## <a name="ondecomprar"></a> Onde comprar bitcoins?
 O bitcoin é um bem digital e assim como outros bens, pode ser adquirido de diversas formas:
 
-* Oferta de bens e/ou produtos em troca de bitcoins;
-* Comprando de outras pessoas que possuem bitcoins;
-* Minerando bitcoins (processo a ser explicado posteriormente).
+* Oferta de bens ou serviços em troca de bitcoins;
+* Trocando bitcoins por alguma moeda estatal como o real ou dólar em algum lugar especializado ou mesmo diretamente com alguma pessoa física (P2P).
+* Minerando bitcoins (processo que atualmente é lucrativo apenas a profissionais, e que será explicado posteriormente).
 
-Aqui falaremos sobre como comprar bitcoins de outras pessoas. Posteriormente falaremos sobre mineração e também sobre oferta de bens e/ou produtos em troca de bitcoins. Como veremos a seguir, é possível comprar bitcoins de três maneiras.
+Aqui falaremos sobre como comprar bitcoins de outras pessoas. Posteriormente falaremos sobre mineração e também sobre oferta de bens e/ou produtos em troca de bitcoins. Como veremos a seguir, é possível comprar bitcoins de três maneiras:
 
-#### 1. Compra/venda direta (pessoa a pessoa)
+#### 1. Negociação direta (P2P / pessoa a pessoa)
 
-Uma das maneiras mais baratas de se comprar bitcoins é comprando diretamente de outras pessoas que já possuem a moeda. Algumas formas de se fazer isso é utilizar sites que permitem essa compra e venda direta (como o [LocalBitcoins](https://localbitcoins.com/)) ou também procurar pessoas na sua cidade que possuam bitcoins e queiram vender.
+Uma das maneiras mais baratas de se negociar bitcoins, porque não tem taxas, é comprando diretamente de outras pessoas que já possuem a moeda. As duas partes chegam a um acordo de preço e a troca é feita. Geralmente quem tem menos reputação entrega o bitcoin ou a moeda local primeiro.
 
-#### 2. Compra/venda indireta (com intermediário)
-Outra forma de se comprar bitcoins (e essa provavelmente é a maneira mais fácil, embora não seja a mais barata) é utilizando um intermediário que viabilize a compra e venda de bitcoins entre pessoas interessadas. Esses intermediários são as "corretoras" de bitcoins, embora sejam mais conhecidas (erroneamente) por *exchanges* no Brasil.
+Por ser uma maneira relativamente arriscada, pois não há um mediador para casos de descumprimento de uma das partes, a **reputação** de alguém deve ser muito considerada. Exemplo: prefira negociar com alguém do seu círculo de amizades (rede de confiança), alguém que você confie muito como familiares e amigos, ou por uma indicação (amigo de amigo). Se a outra parte teu uma reputação duvidosa, prefira negociar aos poucos (divida os valores em várias partes menores e vá trocando aos poucos).
 
-Essas corretoras fornecem um serviço de intermediação entre compradores e vendedores de bitcoin - obviamente cobrando uma taxa para tal. Por causa disso o bitcoin nas corretoras tem um preço final um pouco mais alto do que se fosse comprar de outras maneiras, mas devido ao altíssimo volume de compra/venda de bitcoins, uma operação pode ser realizada até mesmo em segundos.
+Algumas ferramentas auxiliam nesse processo de reputação e rede de confiança, sendo elas:
+* A mais tradicional, confiável e mais importante: [Bitcoin OTC WoT](https://bitcoin-otc.com/trust.php) que mantém um "grafo de confiança" e pode ser acessada através de comandos para um _bot_ de um canal IRC. Se quiser aprender mais, entre na comunidade [Bitcoin OTC WoT Brasil](https://www.facebook.com/groups/otc.br/) para pedir auxílio em português.
+* [LocalBitcoins](https://localbitcoins.com/) lista alguns interessados em negociar na sua região.
 
-Você pode conferir uma extensa lista de corretoras mundiais no [ExchangeWar](http://www.exchangewar.info). Algumas das principais corretoras brasileiras são:
+#### 2. Negociação indireta (com intermediário)
+Outra forma de se negociar bitcoins (e essa provavelmente é a maneira mais conveniente, embora não seja a mais barata) é utilizando um intermediário que viabilize a compra e venda de bitcoins entre pessoas interessadas. Esses intermediários são as "corretoras" ou "bolsas" de bitcoins (mais conhecidas por *exchanges*).
 
- - [Foxbit] (http://www.foxbit.com.br/)
- - [MercadoBitcoin] (https://www.mercadobitcoin.com.br/)
- - [Bitcoin To You] (https://www.bitcointoyou.com/)
- - [Basebit] (https://www.basebit.com.br/)
- - [BitInvest] (https://www.bitinvest.com.br/)
+Essas corretoras fornecem um serviço de intermediação entre compradores e vendedores de bitcoin, cobrando uma taxa para tal. Por causa disso o bitcoin nas corretoras tem um preço final um pouco mais alto do que se fosse comprar de outras maneiras, mas devido ao altíssimo volume, uma operação pode ser realizada instantaneamente.
 
-#### 3. Compra/venda de uma casa de câmbio
-As casas de câmbio são provavelmente a forma mais barata de se obter bitcoins. Elas são empresas que mineram bitcoins, por isso você (tecnicamente) está comprando diretamente do *fornecedor* (vale frisar o itálico).
+Além de usar _exchanges_, você também pode encontrar um intermediário na relação P2P, tornando-a mais segura. Exemplo: um amigo em comum, que pode levar uma comissão previamente combinada para intermediar as duas partes.
+
+Você pode conferir uma lista de corretoras no [ExchangeWar](http://www.exchangewar.info). Algumas das principais corretoras brasileiras são:
+
+* [Foxbit] / Blinktrade (https://foxbit.exchange/)
+* [MercadoBitcoin] (https://www.mercadobitcoin.com.br/)
+* [BitcoinToYou] (https://www.bitcointoyou.com/)
+* [Basebit] (https://www.basebit.com.br/)
+* [BitInvest] (https://www.bitinvest.com.br/)
+
+#### 3. Negociações em uma casa de câmbio
+Ao invés de adotar o modelo de "negociação aberta ao público" como numa _exchange_, as "casas de câmbio" negociam por você e te oferecem uma facilidade maior para comprar e vender seus bitcoins.
 
 **Entre as casas de câmbio disponíveis no Brasil estão**:
- - [CoinBR] (https://www.coinbr.net/)
- - [Coinverse] (https://coinverse.com.br/)
-
+* [CoinBR] (https://www.coinbr.net/)
+* [Coinverse] (https://coinverse.com.br/)
 
 ## Onde gastar bitcoins?
 Bitcoin é uma moeda e por isso é possível negociar qualquer bem diretamente com um negociante utilizando-o. Porém, a aceitação dessa moeda ainda é baixa, principalmente pela falta de conhecimento sobre ela. Mas isso não quer dizer que o poder de compra do bitcoin seja baixo.
