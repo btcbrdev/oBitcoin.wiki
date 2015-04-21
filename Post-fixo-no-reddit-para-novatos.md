@@ -42,7 +42,7 @@ O bitcoin é um bem digital e assim como outros bens, pode ser adquirido de dive
 * Trocando bitcoins por alguma moeda estatal como o real ou dólar em algum lugar especializado ou mesmo diretamente com alguma pessoa física (P2P).
 * Minerando bitcoins (processo que atualmente é lucrativo apenas a profissionais, e que será explicado posteriormente).
 
-Aqui falaremos sobre como comprar bitcoins de outras pessoas. Posteriormente falaremos sobre mineração e também sobre oferta de bens e/ou produtos em troca de bitcoins. Como veremos a seguir, é possível comprar bitcoins de três maneiras:
+Aqui falaremos sobre como comprar bitcoins de outras pessoas. Posteriormente falaremos sobre mineração e também sobre oferta de bens e/ou produtos em troca de bitcoins. Como veremos a seguir, é possível comprar bitcoins destas maneiras:
 
 #### 1. Negociação direta (P2P / pessoa a pessoa)
 
@@ -68,10 +68,6 @@ Você pode conferir uma lista de corretoras no [ExchangeWar](http://www.exchange
 * [BitcoinToYou] (https://www.bitcointoyou.com/)
 * [Basebit] (https://www.basebit.com.br/)
 * [BitInvest] (https://www.bitinvest.com.br/)
-
-#### 3. Negociações em uma casa de câmbio
-Ao invés de adotar o modelo de "negociação aberta ao público" como numa _exchange_, as "casas de câmbio" negociam por você e te oferecem uma facilidade maior para comprar e vender seus bitcoins. As principais brasileiras são:
-
 * [CoinBR] (https://www.coinbr.net/)
 * [Coinverse] (https://coinverse.com.br/)
 
