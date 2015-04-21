@@ -83,15 +83,17 @@ Segue algumas listas de locais que aceitam bitcoin no Brasil:
 * [Bitcoin Empresas] (http://bitcoinempresas.com/)
  
 ## Como minerar bitcoins?
-Para minerar bitcoins você precisa executar um software em um computador que possa realizar uma grande quantidade de processamento de dados. 
+Para minerar bitcoins você precisa executar um software em um computador especializado (ASIC) que possa realizar uma grande quantidade de operações matemáticas demandada pelo sistema de consenso P2P do bitcoin.
 
-Antigamente era possível e rentável minerar bitcoins utilizando o processamento de computadores pessoais (através de simples processadores e placas de vídeo), mas com o tempo essa atividade deixou de ser rentável e tornou-se praticamente impossível para tais máquinas. Isso aconteceu pois o interesse no Bitcoin aumentou muito, trazendo assim mais pessoas para a mineração e impulsionando uma corrida por maior quantidade de processamento. Com o avanço da tecnologia e o aumento do interesse por Bitcoin, mais poder de processamento foi adicionado à rede Bitcoin e isso resultou em um aumento da dificuldade para se encontrar novos Blocos. 
+Logo após a criação do Bitcoin em 2009, era possível e rentável minerar bitcoins utilizando o processamento de computadores pessoais (através de simples processadores e placas de vídeo), mas com o tempo essa atividade deixou de ser rentável e tornou-se praticamente impossível para tais máquinas. Isso aconteceu pois o interesse no Bitcoin aumentou muito, trazendo assim mais pessoas para a mineração e impulsionando uma corrida por maior quantidade de processamento. Com o avanço da tecnologia e o aumento do interesse por Bitcoin, mais poder de processamento foi adicionado à rede Bitcoin e isso resultou em um aumento da dificuldade para se encontrar novos Blocos.
 
 Essa é uma característica do protocolo Bitcoin: **quanto maior o poder de processamento da rede, maior a dificuldade para se minerar bitcoins** - ou seja, maior a dificuldade para se descobrir novos Blocos. Um bloco é um *arquivo* que possui uma identificação (data, hora e informações genéricas) e um registro das transações (movimentação de bitcoins entre endereços) mais recentes. Resumidamente, os mineradores são uma forma de manter a rede Bitcoin segura e operante, algo que demanda muito poder de processamento (o que torna inviável o uso computadores de propósito geral para tal fim) e que, como retribuição por essa tarefa importante, gera uma recompensa em bitcoins pelo trabalho.
 
 Todas as transações, ou seja, as movimentações em bitcoins realizadas entre endereços (carteiras), são *anônimas* pois se caracterizam como uma transferência de fundos de um endereço Bitcoin para outro, que, embora tenham relação indireta com pessoas reais, não possuem uma relação direta. Ou seja, não é possível dizer com absoluta certeza que determinada pessoa é detentora de um endereço a menos que ela diga isso em algum lugar - o que torna o Bitcoin algo pseudônimo, não anônimo (você é anônimo apenas se quiser e tiver conhecimentos para tal). Todas as transações da história da rede Bitcoin são públicas e podem ser conferidas em sites como o [Blockchain Info](https://blockchain.info/pt).
 
-**Então...é impossível minerar hoje em dia?** Não, não é! Para isso existem os ASICs (Circuitos Integrados de Aplicação Específica, em inglês *Application Specific Integrated Circuits*), hardwares específicos para mineração. Há uma lista na [Bitcoin Wiki](https://en.bitcoin.it/wiki/Mining_hardware_comparison), em inglês, onde estão listados todos os ASICs disponíveis no mercado e também placas gráficas e processadores. **É importante notar que embora seja possível minerar bitcoins, não é algo recomendado aos brasileiros, uma vez que o equipamento é caro, importado e possui taxas de importação - além da energia elétrica brasileira, que inviabiliza totalmente o processo.**
+**Então...é impossível minerar hoje em dia num PC comum ou notebook?** Sim, mas não é lucrativo. Para isso existem os ASICs (Circuitos Integrados de Aplicação Específica, em inglês *Application Specific Integrated Circuits*), hardwares específicos para mineração. Há uma lista na [Bitcoin Wiki](https://en.bitcoin.it/wiki/Mining_hardware_comparison), em inglês, onde estão listados todos os ASICs disponíveis no mercado e também placas gráficas e processadores. **É importante notar que embora seja possível minerar bitcoins, não é algo recomendado aos brasileiros, uma vez que o equipamento é caro, importado e possui taxas de importação - além da energia elétrica brasileira, que inviabiliza totalmente o processo.**
+
+_**(REVISADO ATÉ AQUI)**_
 
 ## Guardando seus bitcoins
 Como dinheiro "comum", o bitcoin é guardado em uma carteira, usa-se o termo em inglês *wallet*. Essas carteiras são virtuais, é claro e possuem um endereço, através desse endereço é que acontecem as transações de um usuário ao outro, como se fosse os dados bancários de alguém, porém, totalmente descentralizado, ou seja, você é seu próprio banco.
@@ -142,7 +144,7 @@ E claro, sempre haverá a mineração caso você esteja disposto a investir uma 
 |miliBitcoin |mBTC |0,001 |Subdivisão muito usada |millibit, millicoin, millie |
 |microBitcoin |μBTC |0,000001 |Subdivisão muito usada |bit |
 |Finney |- |0.0000001 |Raramente usado |- |
-|satoshi|- |0.00000001 |Frequentemente usada, menor unidade possível |- |
+|satoshi|- |0.00000001 |Frequentemente usada para negociar altcoins, menor unidade possível |- |
 
 ## Comunidade brasileira
 * Facebook: [Link 1](https://www.facebook.com/groups/btcbr) e [Link 2](https://www.facebook.com/groups/bitcoin.brasil.2)
