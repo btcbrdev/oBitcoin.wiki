@@ -26,7 +26,9 @@ Para se ter uma ideia do preço médio do bitcoin, você pode dar uma olhada em 
 * [Mercado de Bitcoins](https://www.coinbr.net/novo/bitcoins/o-mercado-de-bitcoins/) (CoinBR)
 * [Exchange War](http://exchangewar.info/coinprice?BTC_BRL)
 
-Para um gráfico ao longo do tempo, acesse:
+_Nota importante:_ por ser uma moeda ainda muito recente (inventada em jan/2009) e ainda não muito utilizada, seu preço de mercado ainda é muito volátil. Isso faz do bitcoin um investimento de risco atualmente. O preço tende a ficar mais estável ao longo do tempo, quando o mercado puder definir com mais exatidão seu "preço real". As oscilações também tendem a diminuir conforme o seu _market cap_ (quantidade de moedas x preço) aumentar. Hoje o _market cap_ do bitcoin é de US$ 3 bi, o que pode ser considerado pouco se comparado ao valor de algumas empresas como a Dell (US$ 24 bi) ou ainda de outras _commodities_ como o ouro (US$ 2.600 bi).
+
+Para um gráfico do preço ao longo do tempo, acesse:
 * http://bitcoincharts.com/charts/bitstampUSD#tgSzm1g10zm2g25zvzl
 
 ## <a name="ondecomprar"></a> Onde comprar bitcoins?
