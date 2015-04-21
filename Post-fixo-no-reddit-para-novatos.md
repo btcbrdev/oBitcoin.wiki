@@ -25,7 +25,7 @@ Se você for comprar dólares no Brasil, você terá que procurar uma casa de c�
 Para se ter uma ideia do preço médio do bitcoin, você pode dar uma olhada em sites como os que seguem:
 
 * [Índice Brasileiro de Bitcoin](http://www.brbitcoin.com.br/ixbtc/) (IXBTC)
-* [Mercado de Bitcoins](https://www.coinbr.net/novo/bitcoins/o-mercado-de-bitcoins/) (CoinBR)
+* [Mercado de Bitcoins](https://www.coinbr.net/bitcoins/o-mercado-de-bitcoins/) (CoinBR)
 * [Exchange War](http://exchangewar.info/coinprice?BTC_BRL)
 
 Para um gráfico do preço ao longo do tempo, acesse:
