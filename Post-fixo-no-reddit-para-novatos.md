@@ -63,7 +63,7 @@ Além de usar _exchanges_, você também pode encontrar um intermediário na rel
 
 Você pode conferir uma lista de corretoras no [ExchangeWar](http://www.exchangewar.info). Algumas das principais corretoras brasileiras são:
 
-* [Foxbit] / Blinktrade (https://foxbit.exchange/)
+* [Foxbit / Blinktrade](https://foxbit.exchange/)
 * [MercadoBitcoin] (https://www.mercadobitcoin.com.br/)
 * [BitcoinToYou] (https://www.bitcointoyou.com/)
 * [Basebit] (https://www.basebit.com.br/)
