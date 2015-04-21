@@ -36,11 +36,11 @@ Para um gráfico da volatidade ao longo do tempo, acesse:
 * https://btcvol.info/
 
 ## <a name="ondecomprar"></a> Onde comprar bitcoins?
-Como já [explicado anteriormente](#oque), o Bitcoin é uma moeda digital e assim como as demais moedas, pode ser adquirida de diversas formas:
+O bitcoin é um bem digital e assim como outros bens, pode ser adquirido de diversas formas:
 
- - Oferta de bens e/ou produtos em troca de bitcoins;
- - Comprando de outras pessoas que possuem bitcoins;
- - Minerando bitcoins (processo a ser explicado posteriormente).
+* Oferta de bens e/ou produtos em troca de bitcoins;
+* Comprando de outras pessoas que possuem bitcoins;
+* Minerando bitcoins (processo a ser explicado posteriormente).
 
 Aqui falaremos sobre como comprar bitcoins de outras pessoas. Posteriormente falaremos sobre mineração e também sobre oferta de bens e/ou produtos em troca de bitcoins. Como veremos a seguir, é possível comprar bitcoins de três maneiras.
 
