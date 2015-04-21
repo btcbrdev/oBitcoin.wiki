@@ -13,7 +13,7 @@ Normalmente emprega-se "Bitcoin" em maiúsculo para se referir ao protocolo (bas
 
 A segurança da rede do Bitcoin, ou seja, o que garante que não existirá um chamado "gasto duplo" do mesmo dinheiro, é o consenso da rede P2P feito pela validação das transações por parte dos mineradores. Para que um minerador consiga incluir um bloco válido na rede, ele precisa utilizar um grande poder computacional. O processo de mineração consiste na realização de cálculos matemáticos para a seleção de quais transações válidas serão incluídas no próximo novo bloco do Blockchain, excluindo aquelas que tiveram uma tentativa de "gasto duplo" naquele período. Cada nó da rede, além dos mineradores, também é capaz de verificar a validade das transações incluídas no bloco. É nesse processo também que aparecem os "bitcoins ainda não descobertos". A distribuição dos bitcoins é feita de forma previsível, tendo uma queda de recompensa pela metade de 4 em 4 anos. Serão encontrados no máximo 21 milhões de unidades da moeda.
 
-## <a name="quantovale"></a> Quanto vale um bitcoin?
+## Quanto vale um bitcoin?
 O preço de mercado de um bitcoin é determinado através da lei da oferta e da procura, portanto estando sujeito a variações de preço por causa de acontecimentos políticos e econômicos (como desvalorização e inflação de moedas estatais, conflitos, maior demanda por Bitcoin etc).
 
 Assim como nas moedas estatais, **o preço do bitcoin varia e pode ser diferente dependendo do lugar em que for negociado**.
@@ -35,7 +35,7 @@ Por ser uma moeda ainda muito recente (inventada em jan/2009) e ainda não muito
 Para um gráfico da volatidade ao longo do tempo, acesse:
 * https://btcvol.info/
 
-## <a name="ondecomprar"></a> Onde comprar bitcoins?
+## Onde comprar bitcoins?
 O bitcoin é um bem digital e assim como outros bens, pode ser adquirido de diversas formas:
 
 * Oferta de bens ou serviços em troca de bitcoins;
