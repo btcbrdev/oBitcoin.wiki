@@ -50,7 +50,7 @@ Aqui falaremos sobre como comprar bitcoins de outras pessoas. Posteriormente fal
 
 Uma das maneiras mais baratas de se negociar bitcoins, porque não tem taxas, é comprando diretamente de outras pessoas que já possuem a moeda. As duas partes chegam a um acordo de preço e a troca é feita. Geralmente quem tem menos reputação entrega o bitcoin ou a moeda local primeiro.
 
-Por ser uma maneira relativamente arriscada, pois não há um mediador para casos de descumprimento de uma das partes, a **reputação** de alguém deve ser muito considerada. Exemplo: prefira negociar com alguém do seu círculo de amizades (rede de confiança), alguém que você confie muito como familiares e amigos, ou por uma indicação (amigo de amigo). Se a outra parte teu uma reputação duvidosa, prefira negociar aos poucos (divida os valores em várias partes menores e vá trocando aos poucos).
+Por ser uma maneira relativamente arriscada, pois não há um mediador para casos de descumprimento de uma das partes, a **reputação** de alguém deve ser muito considerada. Exemplo: prefira negociar com alguém do seu círculo de amizades (rede de confiança), alguém que você confie muito como familiares e amigos, ou por uma indicação (amigo de amigo). Se a outra parte tem uma reputação duvidosa, prefira negociar aos poucos (divida os valores em várias partes menores e vá trocando aos poucos).
 
 Algumas ferramentas auxiliam nesse processo de reputação e rede de confiança, sendo elas:
 
