@@ -26,6 +26,9 @@ Para se ter uma ideia do preço médio do bitcoin, você pode dar uma olhada em 
 * [Mercado de Bitcoins](https://www.coinbr.net/novo/bitcoins/o-mercado-de-bitcoins/) (CoinBR)
 * [Exchange War](http://exchangewar.info/coinprice?BTC_BRL)
 
+Para um gráfico ao longo do tempo, acesse:
+* http://bitcoincharts.com/charts/bitstampUSD#tgSzm1g10zm2g25zvzl
+
 ## <a name="ondecomprar"></a> Onde comprar bitcoins?
 Como já [explicado anteriormente](#oque), o Bitcoin é uma moeda digital e assim como as demais moedas, pode ser adquirida de diversas formas:
 
