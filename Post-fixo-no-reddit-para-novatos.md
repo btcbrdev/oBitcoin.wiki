@@ -137,14 +137,14 @@ E claro, sempre haverá a mineração caso você esteja disposto a investir uma 
 ## Unidades comuns do bitcoin
 |Unidade |Abreviação |Quantidade em bitcoin |Uso |Nome alternativo |
 |---|---|---|---|---|
-|Bitcoin |BTC |**1**,00000000| Unidade básica, usada no client padrão|XBT |
-|millibit |mBTC |**0,001**00000 |Padrão em diversos serviços |- |
-|bit |μBTC |**0,000001**00 |Possível novo padrão a ser adotado |microbit |
-|Satoshi|- |0.00000001 |Frequentemente usado para negociar altcoins, menor unidade possível |- |
+|Bitcoin |BTC |**1**,00000000| Unidade básica, usada no client padrão.|XBT |
+|millibit |mBTC |**0,001**00000 |Padrão em diversos serviços. |- |
+|bit |μBTC |**0,000001**00 |Possível novo padrão a ser adotado. |microbit |
+|Satoshi|- |0.00000001 |Frequentemente usado para negociar altcoins, menor unidade possível. |- |
 
 ## Comunidade brasileira
-* Facebook: [Link 1](https://www.facebook.com/groups/btcbr) e [Link 2](https://www.facebook.com/groups/bitcoin.brasil.2)
+* [Facebook](https://www.facebook.com/groups/btcbr)
+* [Facebook (alternativa)](https://www.facebook.com/groups/bitcoin.brasil.2)
 * [Reddit](http://www.reddit.com/r/oBitcoin/)
+* [Reddit (alternativo)](http://www.reddit.com/r/BrasilBitcoin/)
 * [Github (devs)](https://github.com/btcbrdev/)
-* [Bitcointalk.org](https://bitcointalk.org/index.php?board=29.0)
-* IRC: *Freenode #bitcoin-bra*
