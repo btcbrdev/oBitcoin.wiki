@@ -7,23 +7,23 @@ LICENÇA (qualquer uma delas): public domain, MIT, http://unlicense.org/ ou http
 Autores: Guilherme Passos e outros.
 
 ## <a name="oque"></a> O que é bitcoin?
-Bitcoin (BTC ou XBT) é o primeiro e mais importante dinheiro eletrônico sem autoridade central, baseado na tecnologia open source P2P (ponto-a-ponto) Blockchain¹ desenvolvida por Satoshi Nakamoto em janeiro de 2009.
+Bitcoin (BTC ou XBT) é o primeiro e mais importante dinheiro eletrônico sem autoridade central, baseado na tecnologia open source P2P (ponto-a-ponto) Blockchain desenvolvida por Satoshi Nakamoto em janeiro de 2009.
 
-Normalmente emprega-se "Bitcoin" em maiúsculo para se referir ao protocolo (baseado na tecnologia Blockchain) e em minúsculo "bitcoin" para se referir a uma unidade da moeda. Bitcoin, além de um bem digital, pode ser considerado também um sistema de pagamento, totalmente independente de qualquer sistema já existente, como cartões de crédito, Paypal, bancos e outros. Sua capacidade atual é de 7 transações por segundo, mas essa capacidade pode ser aumentada com o passar do tempo se houver necessidade.
+Normalmente emprega-se "Bitcoin" em maiúsculo para se referir ao protocolo (baseado na tecnologia Blockchain) e em minúsculo "bitcoin" para se referir a uma unidade da moeda. Bitcoin, além de um bem digital, pode ser considerado também um sistema de pagamento, totalmente independente de qualquer sistema já existente, como cartões de crédito, Paypal, bancos e outros. Sua capacidade atual estimada é de 7 transações por segundo, mas essa capacidade pode ser aumentada com o passar do tempo se houver necessidade.
 
-A segurança da rede do Bitcoin baseia-se em criptografia avançada. O processo de mineração, consiste na realização de cálculos complexos, e é utilizado para validar transações realizadas e introduzir novos bitcoins no sistema.
+A segurança da rede do Bitcoin, ou seja, o que garante que não existirá um chamado "gasto duplo" do mesmo dinheiro, é o consenso da rede P2P feito pela validação das transações por parte dos mineradores. Para que um minerador consiga incluir um bloco válido na rede, ele precisa utilizar um grande poder computacional. O processo de mineração consiste na realização de cálculos matemáticos para a seleção de quais transações válidas serão incluídas no próximo novo bloco do Blockchain, excluindo aquelas que tiveram uma tentativa de "gasto duplo" naquele período. Cada nó da rede, além dos mineradores, também é capaz de verificar a validade das transações incluídas no bloco. É nesse processo também que aparecem os "bitcoins ainda não descobertos". A distribuição dos bitcoins é feita de forma previsível, tendo uma queda de recompensa pela metade de 4 em 4 anos. Serão encontrados no máximo 21 milhões de unidades da moeda.
 
 ## <a name="quantovale"></a> Quanto vale um bitcoin?
-O preço de mercado de um bitcoin é determinado através da lei da oferta e da procura, portanto estando sujeito a variações de preço por causa de acontecimentos políticos e econômicos (como desvalorização e inflação de moedas estatais, conflitos, maior adoção do Bitcoin, etc.). Num momento de maior procura, o preço do Bitcoin subirá; em momentos de menor demanda, o preço também cairá.
+O preço de mercado de um bitcoin é determinado através da lei da oferta e da procura, portanto estando sujeito a variações de preço por causa de acontecimentos políticos e econômicos (como desvalorização e inflação de moedas estatais, conflitos, maior demanda por Bitcoin etc).
 
-Assim como nas moedas estatais, **o preço do Bitcoin varia e pode ser diferente dependendo do lugar em que for comprado**. Por exemplo, se você for comprar dólares no Brasil, você terá que se dirigir a uma casa de câmbio que poderá ter a cotação de R$3,00 por dólar. Caso vá a outra casa de câmbio, você poderá notar que o preço desta última é R$2,96 por dólar. Cabe a você decidir onde quer comprar o dólar dentre as opções disponíveis.
+Assim como nas moedas estatais, **o preço do bitcoin varia e pode ser diferente dependendo do lugar em que for negociado**.
 
-Com o Bitcoin não é diferente, o preço do Bitcoin pode variar dependendo de onde você comprar (exchanges) ou de quem (diretamente de pessoas). Não se preocupe, explicaremos melhor isso [no próximo tópico](#ondecomprar). Para se ter uma ideia do preço médio do Bitcoin você pode dar uma olhada em sites como os que seguem:
+Se você for comprar dólares no Brasil, você terá que procurar uma casa de câmbio que poderá ter a cotação de R$ 3,00 por dólar, por exemplo. Caso vá a outra casa de câmbio, você poderá notar que o preço poderá ser ligeiramente diferente, além das taxas também variarem. Com o Bitcoin não é diferente. Essa variação entre as _exchanges_ (nome comumente usado para se refererir aos locais de compra e venda de bitcoin) são equilibradas pelo mercado através de _operações de arbitragem_ (comprar num lugar mais barato e vender num mais caro).
 
-* [Mercado de Bitcoins](https://www.coinbr.net/novo/bitcoins/o-mercado-de-bitcoins/) (CoinBR)
+Para se ter uma ideia do preço médio do bitcoin, você pode dar uma olhada em sites como os que seguem:
 
 * [Índice Brasileiro de Bitcoin](http://www.brbitcoin.com.br/ixbtc/) (IXBTC)
-
+* [Mercado de Bitcoins](https://www.coinbr.net/novo/bitcoins/o-mercado-de-bitcoins/) (CoinBR)
 * [Exchange War](http://exchangewar.info/coinprice?BTC_BRL)
 
 ## <a name="ondecomprar"></a> Onde comprar bitcoins?
