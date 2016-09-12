@@ -66,13 +66,11 @@ Além de usar _exchanges_, você também pode encontrar um intermediário na rel
 
 Você pode conferir uma lista de corretoras no [ExchangeWar](http://www.exchangewar.info). Algumas das principais corretoras brasileiras são:
 
-* [Foxbit / Blinktrade](https://foxbit.exchange/)
+* [Walltime](https://walltime.info/)
+* [Foxbit](https://foxbit.exchange/)
 * [MercadoBitcoin] (https://www.mercadobitcoin.com.br/)
 * [BitcoinToYou] (https://www.bitcointoyou.com/)
-* [Basebit] (https://www.basebit.com.br/)
-* [BitInvest] (https://www.bitinvest.com.br/)
 * [CoinBR] (https://www.coinbr.net/)
-* [Coinverse] (https://coinverse.com.br/)
 
 ## Onde gastar bitcoins?
 Hoje é virtualmente possível gastar os bitcoins em qualquer lugar, usando algum intermediário para trocá-los imediatamente sob demanda por alguma moeda local, como numa _exchange_ ou com serviços como Neteller, Xapo ou Gyft.
